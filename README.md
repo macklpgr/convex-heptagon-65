@@ -6,7 +6,7 @@
 
 The conjectured answer is 33. This improves the bound of [66](https://github.com/macklpgr/convex-heptagon-66).
 
-- [The paper](paper/main.pdf) ([source](paper/main.tex)) has the written proof.
+- [The paper](paper/main.pdf) ([source](paper/main.tex)) has the written proof. It is also on [Hexagon](https://hexagonmath.org/2612.07931).
 - [check](check) has the programs that write the formulas and check them.
 - [lean44](lean44) has a Lean proof of one step, the bound 44 for orders that need not come from points. Wilhelm Klopp's [Lean proofs](https://github.com/macklpgr/convex-heptagon-lean) have the same step in a port of its own, `Heptagon.kept44_abstract`, and the theorem behind the 168 formulas.
 
