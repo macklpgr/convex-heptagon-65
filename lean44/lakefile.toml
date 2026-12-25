@@ -1,0 +1,25 @@
+name = "bound44"
+defaultTargets = ["Published", "SignedOrder"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "ES7"
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+# The formulas
+[[lean_lib]]
+name = "Gen"
+roots = ["Sym", "GenM", "GenA", "GenD", "GenF", "GenR", "GenT"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "Published"
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "SignedOrder"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }

@@ -1,0 +1,51 @@
+Origin of the files in this folder. All of it is under the MIT License: LICENSE-Uyar, LICENSE-ReyGonzalez, and for the
+parts marked as new the file LICENSE of this repository.
+
+The starting point is the folder published/ of the Lean proofs for 68, 67 and 66 points (Wilhelm Klopp), which holds the
+Lean code of A. Uyar and C. Rey Gonzalez for Lean 4.37.1. That code is about points of the plane. Here it is about
+finite sets of reals with a sign on every triple.
+
+1. Byte-identical to published/ (56 files)
+
+Ali Uyar, "Seventy-Two Points Force a Convex Heptagon" (doi:10.5281/zenodo.25128413,
+github.com/aliuyar1234/verified-math-bounds, folder 183-erdos-szekeres-es7), Lean folder:
+  ES7/{Count,Truncate,Bridge,Endpoints,Paths,PathRules,Obstructions,Separation,Cases,Ranks,Fixed,FixedSelection,
+  Ordered,Shapes,Catalogue,Activation,Board,BoardRules,Labels,BoardLogic,Missing}.lean
+  ES7/LowCatalogue.lean: only the first part of his file
+
+C. Rey Gonzalez, "Sixty-Nine Points Force a Convex Heptagon", github.com/3A-MES/convex-heptagon-69,
+commit 9350b78, folder r24:
+  Sym, GenM, GenA, GenD, GenF, GenR (.lean, formulas; GenM and GenA are translations of programs of Uyar)
+  ES7/{SymGood,PassD,SelM,SelPoints,SelRead,SelFirst,SelRealise,Equality,SelMake,ArmY,TerminalSame,SelF,SelFPoints,
+  SelFRead,SelFFirst,SelFRealise,SelFMake,TerminalSame22,Split45,Regla,SelR,Kept44,Reflect45,Main45,PassXY,
+  Refs69}.lean
+
+Wilhelm Klopp (copyright 2026):
+  GenT.lean: the formula of T24, a translation of `generate('T', 24)` in r2_sources.py of Uyar
+  ES7/TRead.lean: every terminal board satisfies that formula
+
+In published/ the files of Uyar and Rey Gonzalez have a changed head (`module`, `public import`,
+`@[expose] public section`), and `#print axioms` lines are left out.
+
+2. Changed here (7 files)
+
+Files of Uyar:
+  ES7/Plane.lean      `Frame` is now a finite set of reals with a sign on every triple, the four-point rule and three
+                      bans. `GeneralPosition` is `True` and `HasHeptagon` is `False`; both names stay only so that the
+                      files under 1 need no change. All geometry is left out, `Mono` and `Span` are new.
+  ES7/Chains.lean     `turn` is the sign itself. New proofs of `turn.flip`, `turn_cases`, `join`, `skip_right` and
+                      `skip_left`, from the four-point rule instead of determinants.
+  ES7/Polygon.lean    The three bounds are fields of `Frame` instead of theorems about convex polygons.
+  ES7/Reverse.lean    New proof that the reversed order is again a `Frame`.
+  ES7/Greedy.lean     `count_avoiding` left out.
+  ES7/Reduction.lean  `avoiding_bound`, `avoiding_bound_of_terminal` and `convex_seven_of_111` left out.
+                      These four theorems count all points of a plane set.
+File of Klopp, with `terminal_any_of_23` and `Frame.Ctx.make` from Final69.lean of Rey Gonzalez:
+  Published.lean      `abstract44` added, head rewritten.
+
+3. New here
+
+  SignedOrder.lean, CheckAxioms.lean, lakefile.toml, README.md
+
+lake-manifest.json is the one of the Lean proofs for 68, 67 and 66 points with another package name. Lean and Mathlib are
+not part of this folder; Lake downloads them (Apache License 2.0).

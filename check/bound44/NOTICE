@@ -1,0 +1,12 @@
+The programs in this folder write the 62 formulas behind the bound 44. All of it is under the MIT License.
+
+C. Rey Gonzalez, "Sixty-Nine Points Force a Convex Heptagon", github.com/3A-MES/convex-heptagon-69, commit 9350b78,
+folder r24: Sym, GenM, GenA, GenD, GenF, GenR (.lean). GenM and GenA are translations of programs of Ali Uyar.
+See LICENSE-ReyGonzalez and LICENSE-Uyar.
+
+Wilhelm Klopp (copyright 2026, MIT License): GenT.lean, the formula T24, a translation of `generate('T', 24)` in
+r2_sources.py of Ali Uyar, "Seventy-Two Points Force a Convex Heptagon", github.com/aliuyar1234/verified-math-bounds.
+The files above were moved to Lean 4.37.1 in the same work. Only their heads (`module`, `public import`, `@[expose] public section`)
+changed.
+
+New here: Write.lean (names and file header), lakefile.toml.
